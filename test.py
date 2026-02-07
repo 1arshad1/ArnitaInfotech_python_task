@@ -44,6 +44,6 @@ def test_with_pdf():
 
     print("Match Score:", score, "%")
     assert score >= 0
-    print("TEST PASSED ✅")
+    print("TEST PASSED")
 
 test_with_pdf()
